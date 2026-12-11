@@ -253,13 +253,13 @@ module "cognito_with_triggers" {
 | Name | Version |
 |------|---------|
 | terraform | >= 1.1.5 |
-| aws | >= 4.51.0, < 6.0.0 |
+| aws | >= 4.51.0, < 7.0.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| aws | >= 4.51.0, < 6.0.0 |
+| aws | >= 4.51.0, < 7.0.0 |
 
 ## Modules
 
